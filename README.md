@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm a Full-Stack Developer 👋
 
-<!--
-**Yared-software/yared-software** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 About Me
+- 🌱 I'm continuously learning and improving my development skills.
+- 💻 Interested in building modern and practical web applications.
+- 🚀 Passionate about programming, problem-solving, and technology.
+- 🎯 Working towards becoming a professional Full-Stack Developer.
 
-Here are some ideas to get you started:
+### 🛠️ Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+
+**Backend**
+- Node.js
+- Python
+
+**Database**
+- MySQL
+
+**Tools**
+- Git & GitHub
+- VS Code
+
+### 📌 What I'm Working On
+- Building full-stack web applications.
+- Improving my JavaScript and backend development skills.
+- Learning software development best practices.
+
+### 📫 Connect With Me
+- GitHub: [Your GitHub Profile URL]
+
+---
+⭐ Thanks for visiting my profile!
